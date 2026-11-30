@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carapace — Privacy</title>
+<meta name="description" content="How the Carapace running app handles your data, in plain words.">
+<style>
+  :root { --bg: #F2F3EE; --ink: #2B3E42; --muted: #5A6B6E; --line: #D9DCD2; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1rem 4rem; }
+  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.25rem 0 .5rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+  p, ul { margin: 0 0 .9rem; }
+  ul { padding-left: 1.25rem; }
+  li { margin: .25rem 0; }
+  code { font: .95em ui-monospace, SFMono-Regular, Consolas, monospace; background: #E6E8E0; padding: .05rem .3rem; border-radius: 4px; }
+  a { color: var(--ink); text-underline-offset: 2px; }
+  .updated { color: var(--muted); margin-bottom: 1.5rem; }
+  .back { display: inline-block; margin-bottom: 1.5rem; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="../">← Carapace</a>
+  <h1>Carapace — Privacy</h1>
+  <p class="updated">Last updated: 30 November 2026</p>
+  <p>This page explains, in plain words, what the Carapace running app does with your data. Before the app reads anything, it shows you a short version of this note and asks you to agree. Nothing is read until you do.</p>
+
+  <h2>Who we are</h2>
+  <p>Carapace is a running coach app. It is run by Ross Mowle in the United Kingdom.</p>
+
+  <h2>What the app reads</h2>
+  <p>Only with your consent, and only from the places you choose to connect: Intervals.icu, Apple Health or Health Connect.</p>
+  <ul>
+    <li>Your runs: time, distance, heart rate and the route, if there is one.</li>
+    <li>Each morning's resting heart rate, heart-rate variability (HRV), breathing rate and sleep.</li>
+    <li>What you tell the app yourself: your answers when you set it up, check-ins, pain and how sessions felt.</li>
+  </ul>
+
+  <h2>What the app writes</h2>
+  <p>Only your planned runs, to your own Intervals.icu calendar, so they reach your watch. Nothing else is sent back.</p>
+
+  <h2>Where your data lives</h2>
+  <ul>
+    <li>Your data lives on your phone.</li>
+    <li>It travels only between your phone and Intervals.icu. The app connects straight to Intervals.icu from your phone, and nothing passes through any other server. There is no Carapace server.</li>
+    <li>With an Apple Watch or Health Connect, your data stays on your phone.</li>
+    <li>Nothing is shared with anyone, and nothing is sold. There are no ads.</li>
+  </ul>
+
+  <h2>Connecting Intervals.icu</h2>
+  <p>You connect with a one-tap sign-in at Intervals.icu (or with your own Intervals.icu key). Your sign-in stays on your phone. The app asks for these permissions:</p>
+  <ul>
+    <li><code>ACTIVITY:READ</code>: to read your runs.</li>
+    <li><code>WELLNESS:READ</code>: to read your mornings (resting heart rate, HRV, breathing rate, sleep).</li>
+    <li><code>CALENDAR:WRITE</code>: to put your planned runs on your Intervals.icu calendar.</li>
+    <li><code>SETTINGS:WRITE</code>: to update your Intervals.icu settings, such as your threshold heart rate, so the heart-rate targets on your workouts reach your watch.</li>
+  </ul>
+  <p>You can disconnect at any time, in the app or at <a href="https://intervals.icu/settings">intervals.icu/settings</a>.</p>
+
+  <h2>Diagnostics</h2>
+  <p>The app keeps a log to help fix problems. It stays on your phone unless you choose to tap Share diagnostics and send it yourself.</p>
+
+  <h2>Copying or deleting your data</h2>
+  <p>You can save a copy of everything at any time in the app (Your data → Save a backup). You can delete it all there too, with Delete all my data. That also takes the app's planned workouts off your Intervals.icu calendar, when it can. Deleting can't be undone.</p>
+
+  <h2>Health data and consent</h2>
+  <p>Heart rate, HRV, sleep and what you tell the app about pain are health data. Under UK GDPR they are a special category of personal data, so the app uses them only with your explicit consent, which you give when you agree to the note in the app. You can take it back at any time by disconnecting and deleting your data.</p>
+  <p>The app uses this data to adjust your training. It never diagnoses anything. If something hurts or worries you, see a physio or your GP.</p>
+
+  <h2>Contact</h2>
+  <p>A contact email for questions about your data will be added here soon.</p>
+</main>
+</body>
+</html>
